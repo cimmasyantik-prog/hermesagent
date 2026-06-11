@@ -1,0 +1,16 @@
+agent:
+  name: "Hermes"
+  memory_provider: "sqlite"
+  
+models:
+  default:
+    provider: "openrouter"
+    model: "google/gemini-flash-1.5"
+    api_key: "${OPENROUTER_API_KEY}"
+
+gateways:
+  telegram:
+    enabled: true
+    bot_token: "${TELEGRAM_BOT_TOKEN}"
+    # ⚠️ INI ADALAH JALUR RAHASIANYA (Jangan lupa tambahkan /bot di belakangnya)
+    base_url: "https://hermes-tg-proxy.hermesagent.ku-app.workers.dev/bot"
